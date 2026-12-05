@@ -1,49 +1,32 @@
-<table width="100%">
-  <tr>
-    <td align="left">
-      <strong>AI Engineer</strong> Building, breaking, and shipping.
-    </td>
-    <td align="right">
-      <a href="https://www.linkedin.com/in/muhammad-mustafa-7b4863266/">Portfolio</a> ·
-      <a href="https://www.linkedin.com/in/muhammad-mustafa-7b4863266/">LinkedIn</a> ·
-      <a href="https://x.com/Mustafadev72">X</a>
-    </td>
-  </tr>
-</table>
+# Hi, I'm Mustafa 👋
+
+FAST University | AI & Backend Engineer
 
 
-| Placement | Competition | Host | Date |
-|---|---|---|---|
-| 🏆 **Winner** | Hackathon | SMEC, Sir Syed University | Feb 2026 |
-| 🏆 **Winner** | App Dev Hackathon | AIC , NED University | Mar 2026 |
-| 🏆 **Winner** | Hackathon | DevDay FAST NUCES, Karachi | Apr 2026 |
-| 🏆 **Winner** | Hackathon | SKYBER Sir Syed University | Nov 2026 |
+![Kotlin](https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Codex](https://img.shields.io/badge/-Codex-121212?style=flat-square&logo=openai&logoColor=white)
+![CLI](https://img.shields.io/badge/-CLI-000000?style=flat-square&logo=gnu-bash&logoColor=white)
+![Android](https://img.shields.io/badge/-Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/-Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Web](https://img.shields.io/badge/-Web-4285F4?style=flat-square&logo=google-chrome&logoColor=white)
 
 
-I build **AI-native devtools, coding agents, open-source infrastructure, and creative engineering tools.**
+### Projects
+-  **[VisionOps](https://github.com/MuhammadMustafa18/VisionHarness)** - Describe what you want to detect in plain English, get a working computer vision pipeline. Supports CCTV streams and video uploads.
+-  **[Recluze](https://github.com/MuhammadMustafa18/Recluze)** - standalone desktop app, a rust wrapper around bailey's that turns your personal WhatsApp into an AI-powered bot in under 5 minutes
+-  **[Proteus](https://github.com/MuhammadMustafa18/proteus)** - self-hosted AI workspace with multi-provider LLM support, MCP server integration, tool-calling agents, and a built-in goal/verifier system — all behind a clean dark UI.
+-  **[RedBus Karachi](https://redbus.shop)** - Smart transit router for Karachi's Red Bus & EV network (1K+ users in 48h)
 
-▸ Creator of **[Redbuskhi](https://www.redbuskhi.vercel.app/)** · app launched · 1k+ visitors/month · 10k+ page views<br/>
 
-Currently building **Proteus**, and **Lamplight Jobs**
-<br/>
-<p>
+### Awards
+-  **Coder's Cup 2026 Hackathon** - 1st Place at FAST NUCES
+-  **[Skyber Hackathon 2026](https://lnkd.in/p/ehQC6f2M)** - 1st Place at SSUET for a 3D flight-simulator autonomous landing system
+-  **[DevDay'26 Hackathon](https://lnkd.in/p/eHhJakXw)** - 1st Place at FAST NUCES
+-  **[AI FEST 5.0](https://lnkd.in/p/eey8YGqn)** - 1st Place in the App Dev Hackathon at NED University
+-  **[SMEC'26 Hackathon](https://lnkd.in/p/ewP3tH-Z)** - 1st Place at Sir Syed University of Engineering & Technology
 
-  <img alt="Python" src="https://img.shields.io/badge/Python-161B22?style=flat&logo=python&logoColor=3776AB" />
-  <img alt="C++" src="https://img.shields.io/badge/C++-161B22?style=flat&logo=cplusplus&logoColor=00599C" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161B22?style=flat&logo=typescript&logoColor=3178C6" />
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161B22?style=flat&logo=nextdotjs&logoColor=FFFFFF" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-161B22?style=flat&logo=fastapi&logoColor=009688" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161B22?style=flat&logo=nodedotjs&logoColor=5FA04E" />
-  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat&logo=postgresql&logoColor=4169E1" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-161B22?style=flat&logo=redis&logoColor=FF4438" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-161B22?style=flat&logo=docker&logoColor=2496ED" />
-  <img alt="GCP" src="https://img.shields.io/badge/GCP-161B22?style=flat&logo=googlecloud&logoColor=4285F4" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-161B22?style=flat&logo=linux&logoColor=FCC624" />
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-161B22?style=flat&logo=openai&logoColor=FFFFFF" />
-  <img alt="Gemini" src="https://img.shields.io/badge/Gemini-161B22?style=flat&logo=googlegemini&logoColor=8E75B2" />
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-161B22?style=flat&logo=anthropic&logoColor=D97757" />
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-161B22?style=flat&logo=langchain&logoColor=2B6F4E" />
-  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-161B22?style=flat&logo=huggingface&logoColor=FFD21E" />
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-161B22?style=flat&logo=pytorch&logoColor=EE4C2C" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-161B22?style=flat&logo=tensorflow&logoColor=FF6F00" />
-</p>
+### Academics
+-  **Dean's List** - 4× honoree at FAST NUCES Karachi (BS Computer Science, Class of 2027)
