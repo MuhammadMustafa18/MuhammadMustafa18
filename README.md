@@ -27,7 +27,7 @@ FAST University | AI & Backend Engineer
 -  **[DevDay'26 Hackathon](https://lnkd.in/p/eHhJakXw)** - 1st Place at FAST NUCES
 -  **[AI FEST 5.0](https://lnkd.in/p/eey8YGqn)** - 1st Place in the App Dev Hackathon at NED University
 -  **[SMEC'26 Hackathon](https://lnkd.in/p/ewP3tH-Z)** - 1st Place at Sir Syed University of Engineering & Technology
--  **Google Developer Groups Pakistan** - Best accessibility solution
+-  **Google Developer Groups Pakistan buildathon 2026** - Best accessibility solution
 
 ### Academics
 -  **Dean's List** - 4× honoree at FAST NUCES Karachi (BS Computer Science, Class of 2027)
